@@ -1,3 +1,4 @@
 # Documentation
 
 - [Glossary](glossary/README.md)
+- [Contributing](../CONTRIBUTING.md)
