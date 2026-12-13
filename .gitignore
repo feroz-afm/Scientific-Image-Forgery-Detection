@@ -6,3 +6,4 @@ venv/
 *.pth
 *.pt
 *.h5
+data/raw/
