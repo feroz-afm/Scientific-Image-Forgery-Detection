@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Scientific Image Forgery Detection">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#1e3a5f"/>
+    </linearGradient>
+    <pattern id="cells" width="40" height="40" patternUnits="userSpaceOnUse">
+      <circle cx="20" cy="20" r="1.4" fill="#334a6b"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <rect width="1200" height="300" fill="url(#cells)"/>
+
+  <!-- figure panel with a copied region -->
+  <g transform="translate(820 60)">
+    <rect width="300" height="180" rx="10" fill="#e2e8f0"/>
+    <ellipse cx="70" cy="60" rx="30" ry="20" fill="#7c3aed" opacity="0.75"/>
+    <ellipse cx="150" cy="120" rx="26" ry="18" fill="#7c3aed" opacity="0.6"/>
+    <ellipse cx="240" cy="55" rx="30" ry="20" fill="#7c3aed" opacity="0.75"/>
+    <rect x="34" y="34" width="72" height="52" fill="none" stroke="#f59e0b" stroke-width="3" stroke-dasharray="7 5"/>
+    <rect x="204" y="29" width="72" height="52" fill="none" stroke="#ef4444" stroke-width="3"/>
+    <path d="M106 60 C150 20, 170 20, 204 52" fill="none" stroke="#f59e0b" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <text x="70" y="108" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#b45309" text-anchor="middle">source</text>
+    <text x="240" y="100" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#b91c1c" text-anchor="middle">copy</text>
+  </g>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#f59e0b"/>
+    </marker>
+  </defs>
+
+  <text x="60" y="120" font-family="Helvetica, Arial, sans-serif" font-size="46" font-weight="700" fill="#f8fafc">Scientific Image</text>
+  <text x="60" y="175" font-family="Helvetica, Arial, sans-serif" font-size="46" font-weight="700" fill="#f8fafc">Forgery Detection</text>
+  <text x="60" y="222" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#cbd5e1">Copy-move segmentation in biomedical figures · lightweight Mask R-CNN · PyTorch</text>
+</svg>

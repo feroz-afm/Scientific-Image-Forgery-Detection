@@ -1,0 +1,13 @@
+# Core helpers (masks, RLE, metrics)
+numpy
+opencv-python-headless
+
+# Training and the notebook
+torch
+torchvision
+albumentations
+scikit-learn
+pillow
+pandas
+matplotlib
+tqdm
