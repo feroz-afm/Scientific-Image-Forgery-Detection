@@ -1,5 +1,8 @@
 cff-version: 1.2.0
+message: If you use this work, please cite it.
 title: Scientific Image Forgery Detection
 authors:
   - family-names: Ahmed
     given-names: Md Feroz
+repository-code: https://github.com/feroz-afm/Scientific-Image-Forgery-Detection
+license: MIT
